@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilal Arif Awan | Aspiring DevOps &amp; SRE Portfolio</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand" aria-label="Bilal Arif Awan Home">
+        <span class="brand-monogram" aria-hidden="true">BA</span>
+        <span class="brand-text">Bilal Arif Awan</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#pathway" class="nav-link">Pathway</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+          <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#journal" class="nav-link">Journal</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+        title="Toggle color theme"
+      >
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">DevOps Engineer &bull; Site Reliability Engineer</p>
+          <h1 id="hero-heading">Bilal Arif Awan</h1>
+          <p class="subtitle">Aspiring DevOps Engineer &amp; BSCS Student (5th Semester)</p>
+          <p class="lead">
+            I'm a Computer Science student curious about how systems work under the hood and driven
+            to turn ideas into reliable technology. Focused on Linux administration, AWS EC2/Apache
+            hosting, networking architecture, and continuous learning—working toward building and
+            operating systems rather than just using them.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-secondary-dark" href="#contact">Contact Me</a>
+            <a class="btn btn-ghost-dark" href="#resume">Resume</a>
+          </div>
+          <div class="hero-highlights">
+            <span>UMT &bull; 2024–2028</span>
+            <span>AWS SA Pro (In Progress)</span>
+            <span>3 Featured Projects</span>
+          </div>
+        </div>
+
+        <aside class="hero-profile" aria-label="Visual Identity and Selected Work">
+          <div class="avatar-ring">
+            <img
+              src="assets/profile.jpeg"
+              alt="Portrait of Bilal Arif Awan"
+              class="profile-photo"
+            />
+          </div>
+          <div class="hero-mini-card">
+            <p class="mono-label">SELECTED EVIDENCE</p>
+            <ul class="preview-list">
+              <li>
+                <strong>Campus Network Packet Tracer</strong>
+                <span>Multi-subnet enterprise topology</span>
+              </li>
+              <li>
+                <strong>AWS EC2 Apache Deployment</strong>
+                <span>Live HTTP hosting &amp; Security Groups</span>
+              </li>
+              <li>
+                <strong>SchedPulse (P3 &middot; SchedLab)</strong>
+                <span>C++17 OS core, FastAPI &amp; Docker</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About Me</h2>
+        <div class="card card-accent">
+          <p>
+            For me, Computer Science is more than writing programs—it is about thinking creatively,
+            solving real-world problems, and making software run dependably. I enjoy exploring
+            networking topologies, troubleshooting Linux servers, and understanding how code behaves
+            once deployed.
+          </p>
+          <p>
+            My strengths include systematic root-cause debugging, clean separation of concerns, and
+            documenting reproducible steps. I value reliability, honesty in technical claims,
+            security hygiene, and steady improvement.
+          </p>
+          <p class="honesty-note">
+            <strong>Current Experience Statement:</strong> I do not yet hold formal industry DevOps
+            or SRE employment. Every artifact in this portfolio reflects university coursework, lab
+            engineering, and independent academic builds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pathway" class="section section-alt" aria-labelledby="pathway-heading">
+      <div class="container">
+        <h2 id="pathway-heading">Career Pathway</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>DevOps &amp; Reliability Focus</h3>
+            <p>
+              DevOps and Site Reliability Engineering connect development with resilient operations
+              through repeatable builds, network/firewall hygiene, automated testing, and observable
+              deployments.
+            </p>
+            <p>
+              I chose this direction because I enjoy solving operational puzzles—from closed EC2
+              Security Group ports to Linux execute permissions and cross-subnet routing issues.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Target &amp; Capability Comparison</h3>
+            <ul class="bullet-list">
+              <li><strong>Preferred Domains:</strong> DevOps Engineer and Site Reliability Engineer</li>
+              <li><strong>Target Roles:</strong> Junior DevOps Intern, Cloud / SRE Intern</li>
+              <li><strong>Current Strengths:</strong> Linux CLI, AWS EC2/Apache, subnetting, Git, C++17 basics</li>
+              <li><strong>Capability Gap:</strong> Production CI/CD, container orchestration, IaC &amp; SLO monitoring</li>
+              <li><strong>Reference Basis:</strong> Coursework brief &amp; AWS Solutions Architect study track</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Skills and Competencies</h2>
+        <p class="section-note">
+          Descriptive capability levels are used instead of unsupported numeric percentages.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Foundational &amp; Coursework</h3>
+            <ul class="skill-list">
+              <li>
+                <strong>Cisco Packet Tracer &amp; Subnetting</strong>
+                <span>Applied independently in a project</span>
+                <a href="#case-campus">Evidence: Campus Network</a>
+              </li>
+              <li>
+                <strong>AWS EC2, IAM &amp; S3</strong>
+                <span>Practiced in coursework</span>
+                <a href="#case-apache">Evidence: EC2 Case Study</a>
+              </li>
+              <li>
+                <strong>Apache HTTP Server &amp; Linux CLI</strong>
+                <span>Practiced in coursework</span>
+                <a href="#case-apache">Evidence: EC2 Case Study</a>
+              </li>
+              <li>
+                <strong>C++17 &amp; Operating Systems</strong>
+                <span>Practiced in team coursework</span>
+                <a href="#case-schedpulse">Evidence: SchedPulse</a>
+              </li>
+              <li>
+                <strong>HTML5, CSS3 &amp; JavaScript</strong>
+                <span>Foundational understanding</span>
+                <a href="#projects">Evidence: Portfolio Repo</a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Currently Learning</h3>
+            <ul class="bullet-list">
+              <li><strong>AWS Certified Solutions Architect – Professional</strong> (prep in progress)</li>
+              <li><strong>Docker Compose &amp; FastAPI workflows</strong> (via SchedPulse team lab)</li>
+              <li><strong>Bash Scripting</strong> (permissions &amp; repeatable CLI habits)</li>
+              <li><strong>Git &amp; GitHub Actions basics</strong></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Priority Skill Gaps (Planned)</h3>
+            <ul class="bullet-list">
+              <li>Production CI/CD pipelines &amp; automated rollbacks</li>
+              <li>Infrastructure as Code (Terraform)</li>
+              <li>Observability, log aggregation &amp; alerting (SRE fundamentals)</li>
+              <li>HTTPS reverse proxies &amp; automated TLS renewal</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading">Education and Learning Achievements</h2>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-top">
+              <h3>BS Computer Science</h3>
+              <span class="badge badge-progress">2024 – 2028</span>
+            </div>
+            <p class="meta">University of Management &amp; Technology &bull; 5th Semester &bull; CGPA: 3.14</p>
+            <p>
+              Coursework spans Data Structures, Algorithms, Object-Oriented Programming, Databases,
+              Operating Systems, Networking, and Web Technologies—building core systems thinking for
+              DevOps and SRE work.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>FSc Pre-Engineering (Mathematics)</h3>
+              <span class="badge badge-done">2022 – 2024</span>
+            </div>
+            <p class="meta">Unique College</p>
+            <p>
+              Focused on Mathematics, Physics, and Chemistry, developing strong quantitative and
+              analytical problem-solving discipline.
+            </p>
+          </article>
+        </div>
+
+        <div class="card mt-1">
+          <h3>Certifications &amp; Training</h3>
+          <p>
+            <strong>AWS Certified Solutions Architect – Professional:</strong>
+            <span class="badge badge-progress">In Progress</span> — Active exam preparation; not yet
+            earned or listed as a completed credential.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Project Gallery</h2>
+        <p class="section-note">
+          Three non-portfolio projects aligned with DevOps and Site Reliability Engineering.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="networking">Networking</button>
+          <button type="button" class="filter-btn" data-filter="cloud">AWS / Cloud</button>
+          <button type="button" class="filter-btn" data-filter="systems">OS / Systems</button>
+        </div>
+
+        <div id="project-grid" class="grid-3">
+          <article class="card project-card" data-category="networking">
+            <div class="evidence-thumb" aria-hidden="true">NET // CAMPUS TOPOLOGY</div>
+            <div class="card-top">
+              <h3>Campus Network Packet Tracer</h3>
+              <span class="badge badge-done">Completed</span>
+            </div>
+            <p>
+              End-to-end campus network architecture engineered in Cisco Packet Tracer with
+              hierarchical subnet segmentation, inter-subnet routing, gateway resilience, and full
+              reachability validation.
+            </p>
+            <p class="tags">Packet Tracer &bull; Subnetting &bull; Routing</p>
+            <div class="card-actions">
+              <a href="#case-campus">Case Study</a>
+              <a href="https://github.com/BilalArifAwan/campus-network-packet-tracer" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="cloud">
+            <div class="evidence-thumb" aria-hidden="true">AWS // EC2 + APACHE</div>
+            <div class="card-top">
+              <h3>AWS EC2 Apache Web Deployment</h3>
+              <span class="badge badge-done">Completed</span>
+            </div>
+            <p>
+              Live cloud hosting deployment on Amazon EC2 running Apache, configured with inbound
+              Security Group rules, SFTP/Git transfer workflows, and service verification.
+            </p>
+            <p class="tags">AWS EC2 &bull; Apache &bull; Linux</p>
+            <div class="card-actions">
+              <a href="#case-apache">Case Study</a>
+              <a href="http://16.178.30.60/" target="_blank" rel="noopener noreferrer">Live Endpoint</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="evidence-thumb" aria-hidden="true">OS // SCHEDPULSE</div>
+            <div class="card-top">
+              <h3>SchedPulse (P3 &middot; SchedLab)</h3>
+              <span class="badge badge-progress">In Progress</span>
+            </div>
+            <p>
+              Team OS Lab visualizer pairing deterministic CPU scheduling simulation with real Linux
+              child-process execution in a 5-layer Docker Compose stack.
+            </p>
+            <p class="tags">C++17 &bull; FastAPI &bull; Docker Compose</p>
+            <div class="card-actions">
+              <a href="#case-schedpulse">Case Study</a>
+              <a href="https://github.com/umt-schedpulse-teamZHB" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <p id="empty-filter-msg" class="empty-state" hidden>
+          No projects match the selected filter. Click <strong>All</strong> to reset.
+        </p>
+      </div>
+    </section>
+
+    <section id="case-studies" class="section section-alt" aria-labelledby="cases-heading">
+      <div class="container">
+        <h2 id="cases-heading">Project Case Studies</h2>
+
+        <article id="case-campus" class="card case-card">
+          <h3>1. Campus Network Packet Tracer</h3>
+          <dl class="case-grid">
+            <div><dt>1. Overview</dt><dd>Multi-segment campus topology modeled in Cisco Packet Tracer to demonstrate structured L2/L3 network engineering.</dd></div>
+            <div><dt>2. Problem Statement</dt><dd>Unsegmented campus networks suffer from broadcast noise, IP collisions, and unpredictable cross-department reachability.</dd></div>
+            <div><dt>3. Intended Users</dt><dd>Network administrators, DevOps/SRE learners troubleshooting VPC/hybrid routing, and academic reviewers.</dd></div>
+            <div><dt>4. Objectives &amp; Scope</dt><dd>Engineer clean IPv4 subnets, configure routers/switches and gateways, and verify ICMP flows (no physical hardware).</dd></div>
+            <div><dt>5. Technologies</dt><dd>Cisco Packet Tracer, IPv4 subnetting, routing/switching, ICMP simulation diagnostics.</dd></div>
+            <div><dt>6. Approach</dt><dd>Planned address blocks first, isolated functional zones, configured gateway/route paths, and stress-tested links.</dd></div>
+            <div><dt>7. Outputs</dt><dd>Reproducible topology repository documenting subnet boundaries and verified inter-subnet connectivity.</dd></div>
+            <div><dt>8. Evidence</dt><dd>Attach exported topology screenshots, IP table, and ping verification captures from the repo before viva.</dd></div>
+            <div><dt>9. Challenges &amp; Fixes</dt><dd>Resolved blackholed traffic caused by mismatched gateways and incomplete route entries, then re-validated paths.</dd></div>
+            <div><dt>10. Testing</dt><dd>Targeted ping and simulation checks across every subnet pair and edge link.</dd></div>
+            <div><dt>11. Results &amp; Limits</dt><dd>Cleanly models enterprise-style routing in simulation; lacks automated drift detection or live BGP telemetry.</dd></div>
+            <div><dt>12. Lessons &amp; Future</dt><dd>Version IP plans like code, add ACL/VLAN hardening labs, and map equivalents directly to AWS VPCs.</dd></div>
+            <div><dt>13. Artifacts</dt><dd><a href="https://github.com/BilalArifAwan/campus-network-packet-tracer" target="_blank" rel="noopener noreferrer">campus-network-packet-tracer</a></dd></div>
+          </dl>
+        </article>
+
+        <article id="case-apache" class="card case-card">
+          <h3>2. AWS EC2 Apache Web Deployment</h3>
+          <dl class="case-grid">
+            <div><dt>1. Overview</dt><dd>Deploying a web project onto an AWS EC2 instance served by Apache HTTP Server.</dd></div>
+            <div><dt>2. Problem Statement</dt><dd>Local files are unreachable externally without cloud routing, firewall rules, and web server config.</dd></div>
+            <div><dt>3. Intended Users</dt><dd>Course evaluators, reviewers, and cloud/DevOps portfolio visitors.</dd></div>
+            <div><dt>4. Objectives &amp; Scope</dt><dd>Provision EC2, open HTTP access, serve static assets; custom domain/TLS out of scope.</dd></div>
+            <div><dt>5. Technologies</dt><dd>AWS EC2, Security Groups, Apache HTTP Server, Linux, Git/SFTP.</dd></div>
+            <div><dt>6. Approach</dt><dd>Uploaded site files to web root, opened inbound port 80, and restarted Apache cleanly.</dd></div>
+            <div><dt>7. Outputs</dt><dd>Reachable HTTP endpoint at <code>http://16.178.30.60/</code>.</dd></div>
+            <div><dt>8. Evidence</dt><dd>Include EC2 console, Security Group rules, and live browser screenshots before final submission.</dd></div>
+            <div><dt>9. Challenges &amp; Fixes</dt><dd>Initial load failed because port 80 was closed; updated Security Group inbound rules and restarted Apache.</dd></div>
+            <div><dt>10. Testing</dt><dd>Browser access verification and service status checks after config updates.</dd></div>
+            <div><dt>11. Results &amp; Limits</dt><dd>Demonstrates live hosting; plain HTTP only and tied to manual instance uptime.</dd></div>
+            <div><dt>12. Lessons &amp; Future</dt><dd>Audit firewall rules pre-launch, automate deployments, and add HTTPS reverse proxy setup.</dd></div>
+            <div><dt>13. Artifacts</dt><dd><a href="http://16.178.30.60/" target="_blank" rel="noopener noreferrer">http://16.178.30.60/</a></dd></div>
+          </dl>
+        </article>
+
+        <article id="case-schedpulse" class="card case-card">
+          <h3>3. SchedPulse (P3 &middot; SchedLab — OS Lab Team Project)</h3>
+          <dl class="case-grid">
+            <div><dt>1. Overview</dt><dd>Operating Systems lab project (CC323L) by M. Zulkifal, M. Huzafa, and Bilal Arif Awan comparing simulated and real Linux CPU scheduling.</dd></div>
+            <div><dt>2. Problem Statement</dt><dd>Static Gantt charts hide context-switch overhead and real kernel vs. user CPU time; web calculators rarely execute real processes.</dd></div>
+            <div><dt>3. Intended Users</dt><dd>Undergraduate OS students and lab TAs at UMT running interactive walkthroughs.</dd></div>
+            <div><dt>4. Objectives &amp; Scope</dt><dd>Animate six scheduling policies, benchmark real Linux child processes, and generate shareable <code>/s/&lt;token&gt;</code> links.</dd></div>
+            <div><dt>5. Technologies</dt><dd>C++17 (g++, Makefile, nlohmann/json, valgrind), FastAPI, PostgreSQL, HTML/CSS/JS, Docker Compose, GitHub Actions.</dd></div>
+            <div><dt>6. Approach</dt><dd>5-layer containerized stack using stateless stdin/stdout JSON IPC to invoke <code>schedlab</code> with <code>fork</code>/<code>execvp</code>/<code>getrusage</code>.</dd></div>
+            <div><dt>7. Outputs</dt><dd>Simulation mode (FCFS, SJF, SRTF, Priority, RR, 3-queue MLFQ) plus Real Process Mode metrics and shareable links.</dd></div>
+            <div><dt>8. Evidence</dt><dd>Attach repo architecture diagram, Docker Compose/CI screenshots, and valgrind output before viva.</dd></div>
+            <div><dt>9. Challenges &amp; Fixes</dt><dd>Bounded workloads (max 20 processes) and 5s <code>SIGKILL</code> + <code>waitpid</code> timeouts prevent runaway processes; kept simulations deterministic against vCPU noise.</dd></div>
+            <div><dt>10. Testing</dt><dd>Team verification targets zero-zombie reaping, memory-leak checks (valgrind), and API timeout safety.</dd></div>
+            <div><dt>11. Results &amp; Limits</dt><dd>Free-tier shared vCPUs add wall-clock noise; clearly document personal commit ownership during viva.</dd></div>
+            <div><dt>12. Lessons &amp; Future</dt><dd>Keep deterministic baselines separate from host-noisy benchmarks and expand automated CI test gates.</dd></div>
+            <div><dt>13. Artifacts</dt><dd><a href="https://github.com/umt-schedpulse-teamZHB" target="_blank" rel="noopener noreferrer">umt-schedpulse-teamZHB</a></dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <h2 id="roadmap-heading">Career Roadmap (6–12 Months)</h2>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-top">
+              <h3>Stage 1: Networking, Linux &amp; Hosting</h3>
+              <span class="badge badge-done">Completed</span>
+            </div>
+            <p class="meta">Target: Months 1–2</p>
+            <p>Output: Campus Network topology, EC2 Apache deployment, and Bash permission workflows.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <h3>Stage 2: Cloud Architecture &amp; OS Lab</h3>
+              <span class="badge badge-progress">In Progress</span>
+            </div>
+            <p class="meta">Target: Months 2–5</p>
+            <p>Output: AWS SA Professional prep notes and SchedPulse Dockerized deployment delivery.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <h3>Stage 3: CI/CD &amp; Container Reliability</h3>
+              <span class="badge badge-planned">Planned</span>
+            </div>
+            <p class="meta">Target: Months 6–9</p>
+            <p>Output: Automated GitHub Actions lint/test/deploy pipeline and health-check probes.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <h3>Stage 4: IaC, Observability &amp; SRE Prep</h3>
+              <span class="badge badge-planned">Planned</span>
+            </div>
+            <p class="meta">Target: Months 9–12</p>
+            <p>Output: Starter Terraform VPC lab, metrics/logging notes, and DevOps/SRE internship prep.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section section-alt" aria-labelledby="resume-heading">
+      <div class="container">
+        <h2 id="resume-heading">Resume and Professional Profiles</h2>
+        <div class="card resume-box">
+          <div>
+            <h3>Resume Summary</h3>
+            <p>
+              BSCS student (UMT, 2024–2028) preparing for DevOps and Site Reliability Engineering
+              roles with practical exposure to AWS EC2, Apache, Linux CLI, Packet Tracer networking,
+              and containerized OS coursework. Studying for AWS Certified Solutions Architect –
+              Professional.
+            </p>
+            <p>
+              <strong>Profile:</strong>
+              <a href="https://github.com/BilalArifAwan" target="_blank" rel="noopener noreferrer">
+                GitHub (BilalArifAwan)
+              </a>
+            </p>
+          </div>
+          <div class="resume-actions">
+            <a class="btn btn-primary" href="resume.pdf" download>Download PDF Resume</a>
+            <small class="hint">Place your exported <code>resume.pdf</code> in the site root.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journal" class="section" aria-labelledby="journal-heading">
+      <div class="container">
+        <h2 id="journal-heading">Learning Journal</h2>
+        <div class="grid-3">
+          <article class="card">
+            <p class="meta">27 December 2026 &bull; Cloud Computing</p>
+            <h3>Setting Up Apache on AWS EC2</h3>
+            <p><strong>Learned:</strong> Hosting a web app on EC2 requires both server config and firewall rules.</p>
+            <p><strong>Challenge:</strong> Site failed to load because Security Group port 80 was closed.</p>
+            <p><strong>Resolution:</strong> Updated inbound rules and restarted Apache.</p>
+            <p><strong>Next Time:</strong> Verify security groups before launching.</p>
+          </article>
+
+          <article class="card">
+            <p class="meta">27 December 2026 &bull; Operating Systems</p>
+            <h3>Compiling C++ Programs</h3>
+            <p><strong>Learned:</strong> Compiling and running C++ builds directly in Ubuntu's terminal.</p>
+            <p><strong>Challenge:</strong> Hit compilation errors from incorrect CLI commands.</p>
+            <p><strong>Resolution:</strong> Audited command flags/paths and re-ran successfully.</p>
+            <p><strong>Next Time:</strong> Double-check commands and code prior to compile.</p>
+          </article>
+
+          <article class="card">
+            <p class="meta">27 December 2026 &bull; Linux</p>
+            <h3>Working with Bash Scripts</h3>
+            <p><strong>Learned:</strong> Authoring and executing shell scripts on Linux.</p>
+            <p><strong>Challenge:</strong> Script refused to run due to missing execute permissions.</p>
+            <p><strong>Resolution:</strong> Applied <code>chmod +x</code> and re-tested.</p>
+            <p><strong>Next Time:</strong> Audit file permissions before execution.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Contact</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Direct Contact</h3>
+            <p>
+              Email:
+              <a href="mailto:bilalarifawan@gmail.com">bilalarifawan@gmail.com</a>
+            </p>
+            <p class="disclosure">
+              <strong>Demonstration Form Notice:</strong> This form runs client-side validation only.
+              Messages are <strong>not</strong> sent automatically and are not stored on a server or
+              in browser storage. Use the email link above for real inquiries.
+            </p>
+          </div>
+
+          <form id="contact-form" class="card" novalidate>
+            <div class="field">
+              <label for="name">Name *</label>
+              <input id="name" name="name" type="text" required />
+              <small class="error-msg" id="name-error" role="alert"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required />
+              <small class="error-msg" id="email-error" role="alert"></small>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject *</label>
+              <input id="subject" name="subject" type="text" required />
+              <small class="error-msg" id="subject-error" role="alert"></small>
+            </div>
+
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <small class="error-msg" id="message-error" role="alert"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Validate Demo Message</button>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Bilal Arif Awan. Individual Web Technologies Portfolio Project.</p>
+      <div class="footer-links">
+        <a href="https://github.com/BilalArifAwan" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:bilalarifawan@gmail.com">Email</a>
+        <a href="#top" class="back-to-top">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
