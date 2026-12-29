@@ -5,6 +5,8 @@ Hey! I'm Bilal, a 5th semester Computer Science student at UMT. I built this sit
 Right now I'm focused on getting into **DevOps Engineering**. I like figuring out how things work behind the scenes—networking, Linux servers, cloud hosting, and keeping deployments running smoothly.
 
 ## Links
+- **Live Portfolio:** https://bilalarifawan.github.io/BilalArifAwan-portfolio/
+- **Repository:** https://github.com/BilalArifAwan/BilalArifAwan-portfolio
 - **EC2 Deployment:** http://16.178.30.60/
 - **GitHub:** https://github.com/BilalArifAwan
 - **Email:** bilalarifawan@gmail.com
