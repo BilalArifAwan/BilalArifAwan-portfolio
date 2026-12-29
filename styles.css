@@ -659,7 +659,9 @@ h2::after {
   .grid-3 {
     grid-template-columns: 1fr;
   }
+}
 
+@media (max-width: 1199px) {
   .nav-toggle {
     display: flex;
   }
